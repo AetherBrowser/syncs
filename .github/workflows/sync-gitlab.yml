@@ -22,8 +22,9 @@ jobs:
             ["aether"]="Aether"
             ["book"]="Book"
             ["project"]="Project"
+            ["aetherbrowser.org"]="aetherbrowser.org"
             ["EpitechReference"]="EpitechReference"
-            ["EpitechAetherDocs"]="EpitechAetherDocs"
+            ["Conception"]="Conception"
           )
 
           GITLAB_GROUP="aetherbrowser"
